@@ -8,11 +8,9 @@
 2) Execute it thus :-
 
 Ping a single machine.
-
-**wskr --range=MyTestMachine --ping**
+`**wskr --range=MyTestMachine --ping**`
 
 
 Check for a free machine out of a bunch of machines.
-
-**wskr --range=PC01..PC22 --free**
+`**wskr --range=PC01..PC22 --free**`
 
